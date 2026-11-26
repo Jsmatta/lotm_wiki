@@ -30,7 +30,7 @@ Amon kidnaps Klein Moretti into the Forsaken Land of the Gods, forcing him on a 
 
 ## Volume 7: The Great Exodus
 
-The City of Silver and Moon City complete their historic exodus through the Giant King's Court into the outside world, setting eyes upon the real sun for the first time in millennia. The cursed wasteland is left largely empty, save for the subterranean roars of the True Creator and the Chaos Sea.
+The City of Silver and Moon City complete their historic exodus through the Giant King's Court into the outside world, setting eyes upon the sun for the first time in millennia. The cursed wasteland is left largely empty, save for the subterranean roars of the True Creator and the Chaos Sea.
 
 :::
 

@@ -44,7 +44,7 @@ export const CATEGORIES = [
     title: "Gods",
     singular: "God",
     description: "Divine entities, powers, and cosmological forces from the series.",
-    icon: "M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.16c.969 0 1.371 1.24.588 1.81l-3.365 2.444a1 1 0 00-.364 1.118l1.286 3.957c.3.921-.755 1.688-1.539 1.118l-3.365-2.444a1 1 0 00-1.176 0l-3.365 2.444c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L4.06 9.384c-.783-.57-.38-1.81.588-1.81h4.16a1 1 0 00.95-.69l1.286-3.957z",
+    icon: "M3 21h18M5 21V10m5 11V10m4 11V10m5 11V10M3 10h18L12 3 3 10z",
   },
   {
     key: "organizations",
@@ -87,7 +87,7 @@ export const NAV_SECTIONS = [
   {
     label: "Tarot Club",
     path: "/tarot-club",
-    icon: "M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.16c.969 0 1.371 1.24.588 1.81l-3.365 2.444a1 1 0 00-.364 1.118l1.286 3.957c.3.921-.755 1.688-1.539 1.118l-3.365-2.444a1 1 0 00-1.176 0l-3.365 2.444c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L4.06 9.384c-.783-.57-.38-1.81.588-1.81h4.16a1 1 0 00.95-.69l1.286-3.957z",
+    icon: "M7 5l10-2 3 14-3 1M4 7h12v14H4zM8 12h4m-4 4h4",
   },
   ...CATEGORIES.map((category) => ({
     label: category.title,
@@ -96,5 +96,5 @@ export const NAV_SECTIONS = [
   })),
 ];
 
-/** Everything the home page offers as a browsable card (i.e. not Home itself). */
+/** Links shown in the home page directory. */
 export const EXPLORE_SECTIONS = NAV_SECTIONS.slice(1);

@@ -126,12 +126,10 @@ export default function CommandPalette({ isOpen, onClose }) {
             type="search"
             value={query}
             onInput={(e) => setQuery(e.currentTarget.value)}
-            placeholder="TYPE TO SEARCH CLASSIFIED DOSSIERS..."
-            className="grow bg-transparent font-mono text-sm uppercase text-base-content placeholder:text-base-content/50 focus:outline-none"
+            aria-label="Search the wiki"
+            placeholder="Search the wiki…"
+            className="min-w-0 grow bg-transparent font-mono text-sm text-base-content placeholder:text-base-content/50 focus:outline-none"
           />
-          <span className="bg-base-100 border border-base-content/40 font-mono text-[10px] font-bold px-1.5 py-0.5 text-base-content/60">
-            ESC TO EXIT
-          </span>
         </div>
 
         {/* Category Filters */}
@@ -196,14 +194,12 @@ export default function CommandPalette({ isOpen, onClose }) {
                         {item.name}
                       </div>
                       <div className="font-mono text-[10px] opacity-75 uppercase truncate">
-                        {item.label} // VOL. {item.introducedInVolume}
+                        {item.label} introduced in Volume {item.introducedInVolume}
                       </div>
                     </div>
                   </div>
 
-                  <div className="shrink-0 font-mono text-xs font-bold">
-                    {isSelected ? "ENTER ↵" : "→"}
-                  </div>
+                  {isSelected && <kbd className="shrink-0 font-mono text-xs font-bold">Enter</kbd>}
                 </div>
               );
             })
@@ -212,10 +208,10 @@ export default function CommandPalette({ isOpen, onClose }) {
 
         {/* Footer shortcuts */}
         <div className="p-2.5 bg-base-300 border-t-2 border-base-content flex items-center justify-between font-mono text-[10px] text-base-content/70">
-          <div className="flex items-center gap-3">
-            <span>↑↓ NAVIGATE</span>
-            <span>↵ SELECT</span>
-            <span>ESC CLOSE</span>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Arrow keys to navigate</span>
+            <span>Enter to select</span>
+            <span>Esc to close</span>
           </div>
           <div>
             CLEARANCE: <span className="font-bold text-primary">VOL. {selectedVolume}</span>

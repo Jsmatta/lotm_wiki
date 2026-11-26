@@ -6,7 +6,7 @@ category: "places"
 
 ## Overview
 
-**Bansy Harbor** was an eerie, fog-shrouded transit port located on an isolated island along the trade routes between Loen and the Rorsted Archipelago. Known for its quiet fishing community, bizarre roasted meat culinary specialties, and odd local dialect, Bansy harbored a horrifying supernatural secret: it was the ancient sacrificial sanctuary of the Fourth Epoch **Medici Family** and the **Red Angel Evil Spirit**.
+**Bansy Harbor** was an eerie, fog-shrouded transit port located on an isolated island along the trade routes between Loen and the Rorsted Archipelago. Known for its small fishing community, bizarre roasted meat culinary specialties, and odd local dialect, Bansy harbored a horrifying supernatural secret: it was the ancient sacrificial sanctuary of the Fourth Epoch **Medici Family** and the **Red Angel Evil Spirit**.
 
 :::reveal at=3
 

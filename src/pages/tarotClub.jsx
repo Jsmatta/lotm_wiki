@@ -6,20 +6,16 @@ import Modal from "../components/modal.jsx";
 
 const TAROT_MEMBERS = [
   {
-    arcana: "0",
-    roman: "0",
     card: "THE FOOL",
     codename: "Mr. Fool",
     identity: "Klein Moretti",
     pathway: "Fool Pathway (Seer)",
-    role: "Lord of the Mysteries // Convener & Supreme Entity",
+    role: "Lord of the Mysteries and founder of the Tarot Club",
     introducedInVolume: 1,
     characterId: "klein_moretti",
-    description: "The mysterious leader who created the Tarot Club above the gray fog. Revered as an ancient deity awakening from slumber.",
+    description: "The Tarot Club’s founder convenes its meetings above the gray fog, where members revere him as an ancient deity awakening from slumber.",
   },
   {
-    arcana: "VII",
-    roman: "VII",
     card: "JUSTICE",
     codename: "Miss Justice",
     identity: "Audrey Hall",
@@ -30,8 +26,6 @@ const TAROT_MEMBERS = [
     description: "Noble heiress of the Loen Kingdom. The initial convener along with Alger Wilson, providing immense wealth and intelligence.",
   },
   {
-    arcana: "XII",
-    roman: "XII",
     card: "THE HANGED MAN",
     codename: "Mr. Hanged Man",
     identity: "Alger Wilson",
@@ -42,8 +36,6 @@ const TAROT_MEMBERS = [
     description: "Captain of the Blue Avenger and Church of Storms insider with extensive maritime occult knowledge.",
   },
   {
-    arcana: "XIX",
-    roman: "XIX",
     card: "THE SUN",
     codename: "The Sun",
     identity: "Derrick Berg",
@@ -54,8 +46,6 @@ const TAROT_MEMBERS = [
     description: "Youth from the City of Silver in the Forsaken Land. Provides ancient Second and Third Epoch historical records.",
   },
   {
-    arcana: "XXI",
-    roman: "XXI",
     card: "THE WORLD",
     codename: "Mr. World",
     identity: "Gehrman Sparrow (Klein's Marionette)",
@@ -66,8 +56,6 @@ const TAROT_MEMBERS = [
     description: "The feared crazy adventurer of the Five Seas. Used by Mr. Fool to conduct hazardous physical trades and commissions.",
   },
   {
-    arcana: "I",
-    roman: "I",
     card: "THE MAGICIAN",
     codename: "Miss Magician",
     identity: "Fors Wall",
@@ -78,8 +66,6 @@ const TAROT_MEMBERS = [
     description: "Best-selling novelist and close friend of Xio Derecha. Relies on the Tarot Club to survive full moon ravings.",
   },
   {
-    arcana: "XVIII",
-    roman: "XVIII",
     card: "THE MOON",
     codename: "Mr. Moon",
     identity: "Emlyn White",
@@ -90,8 +76,6 @@ const TAROT_MEMBERS = [
     description: "Doll-loving vampire/Sanguine who worships the Earth Mother and trades rare biological concoctions.",
   },
   {
-    arcana: "IX",
-    roman: "IX",
     card: "THE HERMIT",
     codename: "Ma'am Hermit",
     identity: "Cattleya",
@@ -102,8 +86,6 @@ const TAROT_MEMBERS = [
     description: "Admiral of Stars and former disciple of Queen Mystic. Provides Roselle Gustav's secret diary pages.",
   },
   {
-    arcana: "XVII",
-    roman: "XVII",
     card: "THE STAR",
     codename: "Mr. Star",
     identity: "Leonard Mitchell",
@@ -124,106 +106,51 @@ export default function TarotClubPage() {
   return (
     <div className="min-h-screen">
       <main className="container mx-auto px-3 sm:px-6 space-y-12">
-        {/* Header Section */}
-        <section className="bg-base-200 border-2 border-base-content brutal-shadow p-6 sm:p-10">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b-2 border-base-content/20 pb-4">
-            <div>
-              <div className="font-mono text-xs font-bold text-primary tracking-widest uppercase">
-                // DIVINE CONCLAVE //
-              </div>
-              <h1 className="text-3xl sm:text-5xl font-black uppercase font-mono tracking-tight text-base-content mt-1">
-                The Tarot Club Gathering
-              </h1>
-              <p className="mt-2 max-w-2xl text-xs sm:text-sm text-base-content/80 font-mono leading-relaxed">
-                The supreme secret society convened every Monday at 3 PM above the gray fog. Members gather at the bronze table to exchange intelligence, forbidden mysticism, and Blasphemy Slate pages.
-              </p>
-            </div>
+        <header>
+          <h1 className="text-3xl sm:text-5xl font-black uppercase font-mono tracking-tight">
+            The Tarot Club
+          </h1>
+          <p className="mt-2 max-w-2xl text-base-content/80">
+            The Tarot Club meets above the gray fog every Monday at 3 p.m. to trade information,
+            share occult knowledge, and exchange Blasphemy Slate pages.
+          </p>
+        </header>
 
-            <div className="px-3 py-2 bg-base-100 border-2 border-base-content font-mono text-xs font-bold uppercase brutal-shadow-xs shrink-0">
-              <span className="text-base-content/60">CLEARANCE: </span>
-              <span className="text-primary">VOL. {selectedVolume}</span>
-            </div>
-          </div>
-        </section>
-
-        {/* Tarot Arcana Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-6">
-          {TAROT_MEMBERS.map((member) => {
-            const isUnlocked = selectedVolume >= member.introducedInVolume;
-
-            return (
-              <div
-                key={member.card}
-                onClick={() => isUnlocked && setActiveMember(member)}
-                className={`border-2 border-base-content brutal-shadow brutal-card p-6 flex flex-col justify-between gap-4 transition-all ${
-                  isUnlocked
-                    ? "bg-base-200 cursor-pointer hover:border-primary"
-                    : "bg-base-300/80 border-dashed border-base-content/40 opacity-70 cursor-not-allowed"
-                }`}
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 border-b-2 border-base-content/15 pb-2 mb-3 font-mono text-xs">
-                    <span className="font-black text-primary bg-base-100 px-2 py-0.5 border border-black">
-                      ARCANA [{member.roman}]
-                    </span>
-                    <span className="text-[10px] font-bold uppercase text-base-content/60">
-                      VOL. {member.introducedInVolume} REQUIRED
-                    </span>
-                  </div>
-
-                  {isUnlocked ? (
-                    <div className="space-y-2">
-                      <h2 className="text-2xl font-black font-mono uppercase tracking-tight text-base-content">
-                        {member.card}
-                      </h2>
-                      <div className="inline-block bg-accent text-accent-content font-mono text-[10px] font-bold px-2 py-0.5 border border-black uppercase">
-                        {member.codename}
-                      </div>
-                      <div className="font-mono text-xs text-base-content/75 pt-2">
-                        <span className="font-bold text-base-content">MEMBER: </span>
-                        {member.identity}
-                      </div>
-                      <div className="font-mono text-xs text-base-content/75">
-                        <span className="font-bold text-base-content">PATHWAY: </span>
-                        {member.pathway}
-                      </div>
-                    </div>
-                  ) : (
-                    <div className="py-6 text-center space-y-2 font-mono">
-                      <div className="text-sm font-bold text-warning uppercase">[!] SEAT REDACTED</div>
-                      <p className="text-[11px] text-base-content/60">
-                        Higher volume clearance required to unlock this Major Arcana seat.
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                <div className="pt-3 border-t-2 border-base-content/15 flex items-center justify-between font-mono text-xs font-bold">
-                  {isUnlocked ? (
-                    <>
-                      <span className="text-primary">INSPECT SEAT DOSSIER</span>
-                      <span className="text-primary">→</span>
-                    </>
-                  ) : (
-                    <span className="text-base-content/40">CLASSIFIED</span>
-                  )}
-                </div>
-              </div>
-            );
-          })}
-        </div>
+        {/* //kept locked seats anonymous while making available seats keyboard-accessible */}
+        <ul className="max-w-3xl divide-y divide-base-content/20 border-y border-base-content/20">
+          {TAROT_MEMBERS.map((member) => (
+            <li key={member.card}>
+              {selectedVolume >= member.introducedInVolume ? (
+                <button
+                  type="button"
+                  onClick={() => setActiveMember(member)}
+                  className="w-full py-4 text-left hover:bg-base-200 focus-visible:bg-base-200 group"
+                >
+                  <span className="block text-lg font-bold font-mono group-hover:text-primary group-focus-visible:text-primary">
+                    {member.card}
+                  </span>
+                  <span className="block mt-1 text-sm text-base-content/70">{member.identity}</span>
+                </button>
+              ) : (
+                <p className="py-4 text-sm text-base-content/70">
+                  This seat unlocks at Volume {member.introducedInVolume}.
+                </p>
+              )}
+            </li>
+          ))}
+        </ul>
 
         {/* Member Details Modal */}
         {activeMember && (
-          <Modal isOpen={Boolean(activeMember)} onClose={() => setActiveMember(null)} title={`TAROT SEAT // ${activeMember.card}`}>
+          <Modal isOpen={Boolean(activeMember)} onClose={() => setActiveMember(null)} title={activeMember.card}>
             <div className="font-mono space-y-4 text-xs">
-              <div className="p-3 bg-base-100 border-2 border-base-content space-y-2">
+              <div className="space-y-2">
                 <div className="flex items-center justify-between border-b border-base-content/20 pb-2">
                   <span className="text-base-content/60 font-bold">CODENAME:</span>
                   <span className="font-black text-accent uppercase text-sm">{activeMember.codename}</span>
                 </div>
                 <div className="flex items-center justify-between border-b border-base-content/20 pb-2">
-                  <span className="text-base-content/60 font-bold">REAL IDENTITY:</span>
+                  <span className="text-base-content/60 font-bold">IDENTITY:</span>
                   <span className="font-bold uppercase text-primary">{activeMember.identity}</span>
                 </div>
                 <div className="flex items-center justify-between border-b border-base-content/20 pb-2">
@@ -236,18 +163,15 @@ export default function TarotClubPage() {
                 </div>
               </div>
 
-              <div className="p-3 bg-base-100 border-2 border-base-content space-y-1">
-                <div className="font-bold uppercase text-[10px] text-base-content/60">// INTELLIGENCE BRIEF</div>
-                <p className="font-sans text-xs text-base-content/85 leading-relaxed">
-                  {activeMember.description}
-                </p>
-              </div>
+              <p className="font-sans text-sm text-base-content/85 leading-relaxed">
+                {activeMember.description}
+              </p>
 
               <Link
                 to={`/characters/${activeMember.characterId}`}
                 className="btn btn-sm btn-primary rounded-none border-2 border-black font-mono font-bold uppercase tracking-wider w-full brutal-shadow-xs brutal-btn mt-4 block text-center"
               >
-                OPEN FULL CHARACTER PROFILE DOSSIER →
+                View character profile
               </Link>
             </div>
           </Modal>

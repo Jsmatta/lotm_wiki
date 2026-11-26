@@ -71,7 +71,7 @@ export default function Navbar() {
             to="/"
             className="btn btn-ghost rounded-none font-mono font-black text-base sm:text-lg tracking-wider uppercase px-2 hover:bg-base-300"
           >
-            <span className="text-primary">LOTM</span>//WIKI
+            LOTM Wiki
           </Link>
         </div>
 
@@ -79,10 +79,10 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setOpenDropdown("volumes")}
-            className="btn btn-sm bg-accent text-accent-content border-2 border-black rounded-none font-mono font-bold text-xs uppercase tracking-wide gap-1.5 brutal-shadow-xs brutal-btn"
+            className="btn btn-sm btn-ghost rounded-none font-mono font-bold text-xs gap-1.5"
             aria-label="Change reading volume"
           >
-            <span className="opacity-80">[VOL. {selectedVolume}]</span>
+            {selectedVolume > 0 && <span className="text-base-content/70">Volume {selectedVolume}:</span>}
             <span>{volumeTitle(selectedVolume)}</span>
             <Icon path={ICON_PATHS.chevronDown} className="h-3.5 w-3.5 ml-0.5" />
           </button>
@@ -93,10 +93,10 @@ export default function Navbar() {
             <button
               type="button"
               onClick={() => setOpenDropdown("volumes")}
-              className="btn btn-xs bg-accent text-accent-content border-2 border-black rounded-none font-mono font-bold uppercase brutal-shadow-xs"
+              className="btn btn-sm btn-ghost rounded-none font-mono font-bold text-xs"
               aria-label="Change reading volume"
             >
-              V{selectedVolume}
+              Vol. {selectedVolume}
             </button>
           </div>
           <button
@@ -106,7 +106,7 @@ export default function Navbar() {
             aria-label="Open global search (Cmd+K)"
           >
             <Icon path={ICON_PATHS.search} className="h-3.5 w-3.5 text-primary" />
-            <span className="hidden md:inline uppercase text-base-content/70">SEARCH ARCHIVES</span>
+            <span className="hidden md:inline text-base-content/70">Search</span>
             <kbd className="hidden sm:inline-block bg-base-300 px-1.5 py-0.5 border border-base-content/30 text-[10px] font-bold">
               ⌘K
             </kbd>

@@ -39,7 +39,7 @@ Years later, Klein returns to Tingen under the identity of **Dwayne Dantès**. S
 
 ## Volume 8: The Eternal Memory of the Nighthawks
 
-As Klein ascends to **Sequence 0: The Fool** and prepares to enter his divine slumber, his thoughts return to 36 Zouteland Street, the smell of Dunn's bitter coffee, and the quiet camaraderie of his first home in this world:
+As Klein ascends to **Sequence 0: The Fool** and prepares to enter his divine slumber, his thoughts return to 36 Zouteland Street, the smell of Dunn's bitter coffee, and the camaraderie of his first home in this world:
 > *"We are guardians, but also a bunch of miserable wretches that are constantly fighting against threats and madness."*
 
 The Blackthorn Security Company remains etched in the historical memory of the cosmos as the birthplace of the Lord of the Mysteries.

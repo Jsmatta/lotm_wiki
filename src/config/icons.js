@@ -6,5 +6,4 @@ export const ICON_PATHS = {
   search: "M21 21l-4.35-4.35m1.35-5.65a7 7 0 11-14 0 7 7 0 0114 0z",
   menu: "M4 6h16M4 12h16M4 18h7",
   chevronDown: "M19 9l-7 7-7-7",
-  externalLink: "M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14",
 };

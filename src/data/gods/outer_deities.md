@@ -28,7 +28,7 @@ Prior to his temporary physical divergence, the Original Creator's death created
 
 ## Volume 6: Light of the City of Silver & The Cosmos Revealed
 
-Through the Seven Lights of the Spirit World and ancient murals, Klein Moretti discovers that the real existential danger facing Earth is not internal sectarian conflict, but the impending apocalypse driven by the Outer Deities.
+Through the Seven Lights of the Spirit World and ancient murals, Klein Moretti discovers that the greatest existential danger facing Earth is not internal sectarian conflict, but the impending apocalypse driven by the Outer Deities.
 
 :::
 

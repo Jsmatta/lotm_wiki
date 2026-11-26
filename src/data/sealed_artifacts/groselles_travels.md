@@ -21,7 +21,7 @@ Those trapped inside find themselves living alongside legendary historical figur
 
 ## Volume 3: Legend of the Pirate Hunter & The Frozen Expedition
 
-Aboard the *Future*, Klein Moretti, Edwina Edwards, and Danitz are pulled into Groselle's Travels. Klein organizes the diverse historical heroes into an expedition, slaying the King of the North and unlocking the mechanism to escape back to the real world.
+Aboard the *Future*, Klein Moretti, Edwina Edwards, and Danitz are pulled into Groselle's Travels. Klein organizes the diverse historical heroes into an expedition, slaying the King of the North and unlocking the mechanism to escape back to the world outside the book.
 
 :::
 
@@ -29,7 +29,7 @@ Aboard the *Future*, Klein Moretti, Edwina Edwards, and Danitz are pulled into G
 
 ## Volume 4: Undoing the Past & The Passing of Heroes
 
-Upon exiting the book, the ancient heroes, whose natural lifespans had long expired thousands of years ago, rapidly age and peacefully pass away in the real world. Klein reverently collects their remains and Beyonder characteristics, honoring their timeless bravery.
+Upon exiting the book, the ancient heroes, whose natural lifespans had long expired thousands of years ago, rapidly age and peacefully pass away in the world outside the book. Klein reverently collects their remains and Beyonder characteristics, honoring their timeless bravery.
 
 :::
 

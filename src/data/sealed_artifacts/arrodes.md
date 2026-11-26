@@ -28,7 +28,7 @@ The Machinery Hivemind in Backlund, led by Ikanser Bernard, uses Arrodes to inve
 
 ## Volume 3: Legend of the Pirate Hunter & The Remote Radio
 
-Klein establishes a permanent spiritual link with Arrodes using a customized transceiver radio, allowing Arrodes to provide real-time intelligence on pirate admirals, ancient Fourth Epoch families, and church movements.
+Klein establishes a permanent spiritual link with Arrodes using a customized transceiver radio, allowing Arrodes to provide immediate intelligence on pirate admirals, ancient Fourth Epoch families, and church movements.
 
 :::
 

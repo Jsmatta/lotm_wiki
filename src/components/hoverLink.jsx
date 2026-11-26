@@ -110,7 +110,7 @@ export default function HoverLink({ href, children, className }) {
             transform: pos.placeAbove ? "translateY(-100%)" : "none",
             zIndex: 1500,
           }}
-          className="w-72 bg-base-200 border-2 border-base-content brutal-shadow-lg p-3.5 pointer-events-auto font-mono text-left animate-in fade-in duration-150"
+          className="w-72 bg-base-200 border-2 border-base-content brutal-shadow-lg p-3.5 pointer-events-auto font-mono text-left"
           onMouseEnter={() => {
             if (closeTimeoutRef.current) {
               clearTimeout(closeTimeoutRef.current);
@@ -121,7 +121,7 @@ export default function HoverLink({ href, children, className }) {
         >
           {loading ? (
             <div className="py-4 text-center text-xs text-base-content/70">
-              <span className="inline-block animate-pulse">[ DIVINING PREVIEW... ]</span>
+              Loading the entry preview…
             </div>
           ) : data ? (
             <div className="space-y-2.5">
@@ -157,11 +157,6 @@ export default function HoverLink({ href, children, className }) {
                   {data.preview}
                 </p>
               )}
-
-              <div className="pt-1 text-[10px] font-bold text-primary flex items-center justify-between">
-                <span>CLICK TO OPEN DOSSIER</span>
-                <span>→</span>
-              </div>
             </div>
           ) : (
             <div className="text-xs text-base-content/60 py-1">

@@ -38,10 +38,7 @@ export function SectionDropdown({ isOpen, onClose }) {
                   : "bg-base-100 text-base-content border-base-content/40 hover:border-base-content hover:bg-base-300"
               }`}
             >
-              <div className="flex items-center gap-2">
-                <span className="opacity-70 font-mono">//</span>
-                <span className="uppercase">{section.label}</span>
-              </div>
+              <span className="uppercase">{section.label}</span>
               {isActive && <span className="font-black text-sm">✓ OPEN</span>}
             </Link>
           );

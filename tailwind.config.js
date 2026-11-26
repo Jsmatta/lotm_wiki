@@ -56,18 +56,7 @@ export default {
               marginTop: theme('spacing.6'),
               marginBottom: theme('spacing.6'),
               li: {
-                paddingLeft: theme('spacing.2'),
                 marginBottom: theme('spacing.2'),
-                borderLeftWidth: '4px',
-                borderLeftColor: theme('colors.accent/30'),
-                paddingLeft: theme('spacing.3'),
-                backgroundColor: theme('colors.base-100/50'),
-                borderRadiusTopRight: theme('borderRadius.lg'),
-                borderRadiusBottomRight: theme('borderRadius.lg'),
-                marginLeft: `-${theme('spacing.2')}`,
-                '&:hover': {
-                  borderLeftColor: theme('colors.accent/60'),
-                },
               },
             },
             ol: {
@@ -76,18 +65,7 @@ export default {
               marginTop: theme('spacing.6'),
               marginBottom: theme('spacing.6'),
               li: {
-                paddingLeft: theme('spacing.2'),
                 marginBottom: theme('spacing.2'),
-                borderLeftWidth: '4px',
-                borderLeftColor: theme('colors.accent/30'),
-                paddingLeft: theme('spacing.3'),
-                backgroundColor: theme('colors.base-100/50'),
-                borderRadiusTopRight: theme('borderRadius.lg'),
-                borderRadiusBottomRight: theme('borderRadius.lg'),
-                marginLeft: `-${theme('spacing.2')}`,
-                '&:hover': {
-                  borderLeftColor: theme('colors.accent/60'),
-                },
               },
             },
             p: {
@@ -95,9 +73,10 @@ export default {
               marginBottom: theme('spacing.4'),
               lineHeight: theme('lineHeight.relaxed'),
             },
+            //used horizontal rules for quotes to match the article renderer
             blockquote: {
-              borderLeftWidth: '4px',
-              borderLeftColor: theme('colors.primary'),
+              borderBlockWidth: '1px',
+              borderBlockColor: theme('colors.base-300'),
               backgroundColor: theme('colors.base-100/50'),
               paddingLeft: theme('spacing.6'),
               paddingRight: theme('spacing.4'),
@@ -124,8 +103,6 @@ export default {
               overflowX: 'auto',
               marginTop: theme('spacing.6'),
               marginBottom: theme('spacing.6'),
-              borderLeftWidth: '4px',
-              borderLeftColor: theme('colors.accent'),
               code: {
                 backgroundColor: 'transparent',
                 padding: '0',

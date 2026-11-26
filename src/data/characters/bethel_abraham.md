@@ -41,8 +41,7 @@ Corrupted by the Mother Goddess of Depravity, Bethel's return to Earth is engine
 
 ## Volume 8: The Archangel's Heroic Sacrifice
 
-In Volume 8, Bethel returns to Earth. Knowing that his physical survival will invite cosmic destruction, Bethel heroically shouts for the Orthodox Gods to slay him:
-> *"Kill me! Do not let the cosmos descend!"*
+In Volume 8, Bethel returns to Earth. Knowing that his survival would invite cosmic destruction, Bethel calls on the Orthodox Gods to slay him before the cosmos can descend.
 
 Amon parasitizes Bethel and steals his Door Pathway characteristics and Uniqueness to become a dual-pathway True God. Bethel's sacrifice saves Earth's protective barrier, and his remaining uncorrupted legacy is entrusted to Fors Wall and the Abraham Family by The Fool.
 

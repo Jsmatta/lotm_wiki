@@ -6,7 +6,7 @@ category: "characters"
 
 ## Overview
 
-**Sharron (Miss Sharron)** is an aloof, doll-like, and profoundly disciplined leader of the **Temperance Faction** within the **Rose School of Thought**, walking the **Chained Pathway (Mutant Pathway)**. Clad in an iconic dark Gothic bonnet, black Victorian mourning dress, and pale, delicate features that resemble an exquisite porcelain doll, Sharron embodies absolute ascetic restraint, keeping her voice to a quiet whisper and concealing her intense emotions behind an icy, tranquil exterior.
+**Sharron (Miss Sharron)** is an aloof, doll-like, and profoundly disciplined leader of the **Temperance Faction** within the **Rose School of Thought**, walking the **Chained Pathway (Mutant Pathway)**. Clad in an iconic dark Gothic bonnet, black Victorian mourning dress, and pale, delicate features that resemble an exquisite porcelain doll, Sharron embodies absolute ascetic restraint, keeping her voice to a whisper and concealing her intense emotions behind an icy, tranquil exterior.
 
 She and her partner **Maric** become **Klein Moretti's (Sherlock Moriarty's)** most steadfast, trustworthy allies across Backlund, the Five Seas, and the Southern Continent.
 

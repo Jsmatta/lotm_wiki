@@ -6,7 +6,7 @@ category: "places"
 
 ## Overview
 
-The **Harvest Church** is a quaint, peaceful parish church situated on **Rose Street** in the South Borough of **Backlund**, dedicated to the worship of the **Earth Mother**. Nestled amidst fragrant flowerbeds and vegetable gardens, it stands as an oasis of quiet tranquility in the bustling fog capital.
+The **Harvest Church** is a quaint, peaceful parish church situated on **Rose Street** in the South Borough of **Backlund**, dedicated to the worship of the **Earth Mother**. Nestled amidst fragrant flowerbeds and vegetable gardens, it stands as an oasis of tranquility in the bustling fog capital.
 
 Overseen by the towering, gentle warrior-priest **Father Utravsky** (a former Dawn Paladin of the Warrior Pathway), the church provides sanctuary to the troubled and the weary.
 

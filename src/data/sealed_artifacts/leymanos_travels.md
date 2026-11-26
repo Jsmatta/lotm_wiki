@@ -10,7 +10,7 @@ category: "sealed_artifacts"
 
 ## Powers & The Art of Recording
 
-- **Spell Recording**: Allows a Scribe to record Beyonder abilities, spells, and mythical phenomena witnessed in real-time or demonstrated by allies. Once recorded, the ability can be reproduced later at a fraction of the original caster's spiritual cost.
+- **Spell Recording**: Allows a Scribe to record Beyonder abilities, spells, and mythical phenomena witnessed as they occur or demonstrated by allies. Once recorded, the ability can be reproduced later at a fraction of the original caster's spiritual cost.
 - **Versatile Combat Arsenal**: Pages can hold diverse spells from all 22 pathways, from low-level flame tricks to devastating saint-tier divine strikes.
 - **Page Degradation**: Each recorded spell can typically only be cast once or a limited number of times before the inked handwriting fades, requiring re-recording.
 

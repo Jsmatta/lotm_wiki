@@ -23,10 +23,7 @@ export default class ErrorBoundary extends Component {
     if (state.hasError) {
       return (
         <div className="min-h-screen flex items-center justify-center p-4">
-          <div className="bg-base-200 border-2 border-error brutal-shadow-xl p-8 max-w-lg text-center font-mono space-y-4">
-            <div className="inline-block bg-error text-error-content font-mono font-bold text-xs px-2 py-0.5 border border-black uppercase">
-              [!] CONTAINMENT BREACH
-            </div>
+          <div className="p-8 max-w-lg text-center font-mono space-y-4">
             <h3 className="font-black text-2xl uppercase tracking-tight text-base-content">
               Archive Corruption Detected
             </h3>

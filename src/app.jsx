@@ -59,33 +59,14 @@ function AppRoutes() {
   );
 }
 
-const BACKGROUND_IMAGE_URL = "https://i.redd.it/wxd0v1ggbede1.jpeg";
-
 export function App() {
   usePreloadContent();
 
   return (
     <Router>
       <VolumeProvider>
-        {/* Underlying background image */}
-        <div
-          aria-hidden="true"
-          style={{
-            position: "fixed",
-            inset: 0,
-            zIndex: -2,
-            backgroundImage: `url(${BACKGROUND_IMAGE_URL})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-          }}
-        />
-        {/* Technical grid overlay on top of the background image */}
-        <div
-          aria-hidden="true"
-          className="fixed inset-0 -z-1 bg-occult-grid-overlay pointer-events-none"
-        />
-
-        <div className="min-h-screen text-base-content flex flex-col justify-between selection:bg-primary selection:text-primary-content">
+        {/* //used a solid background to keep page content clear of decorative textures */}
+        <div className="min-h-screen bg-base-300 text-base-content flex flex-col justify-between selection:bg-primary selection:text-primary-content">
           <div>
             <Navbar />
             <div className="pt-24 pb-12">
@@ -97,8 +78,7 @@ export function App() {
           <footer className="border-t-2 border-base-content/20 bg-base-300 text-base-content p-6 font-mono text-xs uppercase tracking-wider">
             <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-2">
-                <span className="inline-block w-2.5 h-2.5 bg-primary border border-black"></span>
-                <span className="font-bold text-sm tracking-tight text-base-content">LOTM ARCHIVES // CLASSIFIED</span>
+                <span className="font-bold text-sm tracking-tight text-base-content">LOTM Wiki</span>
               </div>
               <p className="text-base-content/70">
                 ARCHIVE CURATOR:{" "}

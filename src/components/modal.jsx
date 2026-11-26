@@ -64,12 +64,9 @@ export default function Modal({ isOpen, onClose, title, children }) {
         onClick={(event) => event.stopPropagation()}
       >
         <div className="flex items-center justify-between border-b-2 border-base-content/20 pb-3 mb-4">
-          <div className="flex items-center gap-2">
-            <span className="w-2 h-2 bg-primary border border-black"></span>
-            <h3 id={titleId(title)} className="font-mono font-black uppercase text-base sm:text-lg text-base-content">
-              {title}
-            </h3>
-          </div>
+          <h2 id={titleId(title)} className="font-mono font-black uppercase text-base sm:text-lg text-base-content">
+            {title}
+          </h2>
           <button
             type="button"
             className="btn btn-xs btn-square bg-base-100 border-2 border-base-content rounded-none font-mono font-bold hover:bg-error hover:text-error-content"

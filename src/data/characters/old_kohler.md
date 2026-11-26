@@ -6,7 +6,7 @@ category: "characters"
 
 ## Overview
 
-**Old Kohler** was an elderly, impoverished factory worker and day-laborer residing in the destitute slums of **East Borough** in Backlund. Suffering from severe chronic respiratory illness caused by industrial coal smog, Old Kohler struggled to afford stale black bread and a corner of a rented bunk bed, personifying the quiet dignity, endurance, and tragic vulnerability of the Victorian working class.
+**Old Kohler** was an elderly, impoverished factory worker and day-laborer residing in the destitute slums of **East Borough** in Backlund. Suffering from severe chronic respiratory illness caused by industrial coal smog, Old Kohler struggled to afford stale black bread and a corner of a rented bunk bed, personifying the understated dignity, endurance, and tragic vulnerability of the Victorian working class.
 
 He became one of **Sherlock Moriarty's (Klein Moretti's)** most trusted street informants, providing grassroots intelligence on East Borough's underbelly in exchange for modest copper pence.
 

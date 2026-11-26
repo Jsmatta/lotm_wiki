@@ -34,7 +34,7 @@ The Aurora Order's fugitive Lanevus impregnates Megose with the divine fetus of 
 
 ## Volume 2: The Great Smog of Backlund
 
-Mr. A activates the sacrificial magic arrays in Backlund, attempting to summon the True Creator into the real world. The descent is repelled through the combined intervention of Archbishop Anthony Stevenson and Klein Moretti.
+Mr. A activates the sacrificial magic arrays in Backlund, attempting to summon the True Creator into the physical world. The descent is repelled through the combined intervention of Archbishop Anthony Stevenson and Klein Moretti.
 
 :::
 

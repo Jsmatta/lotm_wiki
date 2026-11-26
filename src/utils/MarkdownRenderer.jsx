@@ -1,6 +1,5 @@
 import { useMemo } from 'preact/hooks';
 import ReactMarkdown from 'react-markdown';
-import { Link } from 'react-router-dom';
 import HoverLink from '../components/hoverLink.jsx';
 import { remarkAutoLinkReferences } from './autoLinkReferences.js';
 
@@ -12,14 +11,12 @@ const markdownComponents = {
     </h1>
   ),
   h2: ({children}) => (
-    <h2 className="text-2xl lg:text-3xl font-black uppercase font-mono mt-8 mb-4 text-secondary border-b-2 border-base-content/20 pb-2 flex items-center gap-2">
-      <span className="text-primary font-mono">//</span>
+    <h2 className="text-2xl lg:text-3xl font-black uppercase font-mono mt-8 mb-4 text-secondary border-b-2 border-base-content/20 pb-2">
       {children}
     </h2>
   ),
   h3: ({children}) => (
-    <h3 className="text-xl lg:text-2xl font-bold uppercase font-mono mt-6 mb-3 text-accent flex items-center gap-2">
-      <span className="text-accent">■</span>
+    <h3 className="text-xl lg:text-2xl font-bold uppercase font-mono mt-6 mb-3 text-accent">
       {children}
     </h3>
   ),
@@ -31,10 +28,11 @@ const markdownComponents = {
   h5: ({children}) => <h5 className="text-base font-bold uppercase font-mono mt-4 mb-2 text-secondary">{children}</h5>,
   h6: ({children}) => <h6 className="text-sm font-bold uppercase font-mono mt-3 mb-1 text-accent">{children}</h6>,
   
-  ul: ({children}) => <ul className="space-y-2 my-5 list-none">{children}</ul>,
-  ol: ({children}) => <ol className="space-y-2 my-5 list-decimal list-inside">{children}</ol>,
+  //use standard list markers so each item can sit directly in the article
+  ul: ({children}) => <ul className="space-y-2 my-5 list-disc ps-6">{children}</ul>,
+  ol: ({children, start}) => <ol start={start} className="space-y-2 my-5 list-decimal ps-6">{children}</ol>,
   li: ({children}) => (
-    <li className="relative pl-3 pb-2 border-l-4 border-accent bg-base-100 p-3 my-2 border-t border-r border-b border-base-content/20 font-sans text-sm sm:text-base leading-relaxed">
+    <li className="font-sans text-sm sm:text-base leading-relaxed">
       {children}
     </li>
   ),
@@ -45,8 +43,7 @@ const markdownComponents = {
   em: ({children}) => <em className="text-secondary italic font-serif">{children}</em>,
   
   blockquote: ({children}) => (
-    <blockquote className="border-l-4 border-primary bg-base-100 p-4 my-6 border-t border-r border-b border-base-content/20 font-mono text-sm brutal-shadow-xs italic">
-      <div className="text-primary font-bold text-xs uppercase mb-1 tracking-widest">[OCCULT INSCRIPTION]</div>
+    <blockquote className="border-y border-base-content/20 px-4 my-6 italic">
       {children}
     </blockquote>
   ),

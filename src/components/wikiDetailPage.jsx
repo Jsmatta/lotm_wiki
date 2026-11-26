@@ -7,9 +7,7 @@ import { getWikiReferences } from "../utils/wikiReferences.js";
 import { getExternalReferences } from "../utils/externalReferences.js";
 import { MarkdownRenderer } from "../utils/MarkdownRenderer.jsx";
 import { getCategory } from "../config/categories.js";
-import { ICON_PATHS } from "../config/icons.js";
 import { useSelectedVolume } from "../utils/volumeContext.jsx";
-import Icon from "./icon.jsx";
 import LoadingPage from "./loadingPage.jsx";
 import NotFoundPage from "../pages/notFound.jsx";
 
@@ -60,15 +58,13 @@ export default function WikiDetailPage({ category }) {
     return (
       <div className="min-h-screen">
         <main className="container mx-auto px-3 sm:px-6">
-          <div className="bg-base-200 border-2 border-base-content brutal-shadow p-8 font-mono">
-            <h2 className="text-xl font-black uppercase text-error">[!] RECORD NOT FOUND</h2>
-            <p className="text-sm text-base-content/70 mt-2">
-              The requested {config.singular.toLowerCase()} dossier could not be located in archive volume {selectedVolume}.
-            </p>
-            <Link to={config.route} className="btn btn-sm btn-primary rounded-none border-2 border-black font-mono font-bold uppercase tracking-wider mt-6 brutal-shadow-xs brutal-btn">
-              ← Return to {config.title}
-            </Link>
-          </div>
+          <h1 className="text-2xl font-black font-mono">Entry unavailable</h1>
+          <p className="text-base-content/80 mt-2">
+            This {config.singular.toLowerCase()} entry is unavailable at Volume {selectedVolume}.
+          </p>
+          <Link to={config.route} className="link text-primary font-mono inline-block mt-4">
+            Return to {config.title}
+          </Link>
         </main>
       </div>
     );
@@ -77,128 +73,66 @@ export default function WikiDetailPage({ category }) {
   return (
     <div className="min-h-screen">
       <main className="container mx-auto px-3 sm:px-6">
-        <div className="mb-6 flex items-center justify-between">
-          <Link
-            to={config.route}
-            className="btn btn-sm rounded-none border-2 border-base-content bg-base-200 font-mono text-xs font-bold uppercase tracking-wide brutal-shadow-xs brutal-btn"
-          >
-            ← BACK TO {config.title}
-          </Link>
-          <span className="font-mono text-xs font-bold uppercase tracking-widest text-base-content/60 hidden sm:inline-block">
-            SECURITY LEVEL: VOLUME {selectedVolume}
-          </span>
-        </div>
+        <Link to={config.route} className="link text-primary font-mono inline-block mb-6">
+          Back to {config.title}
+        </Link>
 
-        <div className="flex flex-col lg:flex-row gap-8 items-start">
-          {/* Main Article Dossier */}
-          <div className="flex-1 order-2 lg:order-1 w-full">
-            <article className="bg-base-200 border-2 border-base-content brutal-shadow-lg p-6 sm:p-10">
-              <div className="flex items-center gap-2 mb-4">
-                <span className="w-2.5 h-2.5 bg-primary border border-black"></span>
-                <span className="font-mono text-xs font-bold uppercase tracking-widest text-primary">
-                  [ CLASSIFIED DOSSIER RECORD // {item.label.toUpperCase()} ]
-                </span>
-              </div>
+        <h1 className="text-3xl sm:text-5xl font-black font-mono tracking-tight border-b border-base-content/30 pb-4 mb-6">
+          {item.name}
+        </h1>
 
-              <h1 className="text-3xl sm:text-5xl font-black font-mono uppercase tracking-tight text-base-content border-b-2 border-base-content/30 pb-4 mb-8">
-                {item.name}
-              </h1>
-
-              <MarkdownRenderer
-                content={item.content}
-                references={references}
-                currentPath={currentPath}
+        {/* //kept entry details beside the article without boxing in the prose */}
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem]">
+          <aside className="order-first lg:order-last space-y-4">
+            {item.image && (
+              <img
+                src={item.image}
+                alt={item.name}
+                loading="lazy"
+                decoding="async"
+                className="block w-full max-w-40 lg:max-w-full h-auto"
               />
-            </article>
-          </div>
+            )}
 
-          {/* Sidebar Dossier Sheet */}
-          <aside className="w-full lg:w-80 shrink-0 order-1 lg:order-2">
-            <div className="bg-base-200 border-2 border-base-content brutal-shadow-lg overflow-hidden">
-              <div className="bg-base-300 border-b-2 border-base-content p-3 text-center">
-                <div className="font-mono text-[11px] font-bold uppercase tracking-widest text-base-content/70">
-                  // PROFILE SHEET
-                </div>
-                <h2 className="font-mono font-black text-lg uppercase tracking-tight text-base-content mt-0.5">
-                  {item.name}
-                </h2>
+            <dl className="divide-y divide-base-content/20 border-y border-base-content/20 text-sm">
+              <div className="flex justify-between gap-3 py-2">
+                <dt className="text-base-content/70">Category</dt>
+                <dd className="text-right">{item.label}</dd>
               </div>
-
-              <div className="p-3 bg-base-100 border-b-2 border-base-content">
-                <div className="border-2 border-base-content overflow-hidden bg-base-300">
-                  {item.image ? (
-                    <img
-                      src={item.image}
-                      alt={item.name}
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-auto block"
-                    />
-                  ) : (
-                    <div className="w-full aspect-square flex flex-col items-center justify-center p-4">
-                      <Icon path={config.icon} className="h-16 w-16 text-base-content/20 mb-2" />
-                      <span className="font-mono text-xs font-bold uppercase text-base-content/40">
-                        [NO IMAGE RECORD]
-                      </span>
-                    </div>
-                  )}
-                </div>
+              <div className="flex justify-between gap-3 py-2">
+                <dt className="text-base-content/70">Introduced in</dt>
+                <dd className="text-right">Volume {item.introducedInVolume}</dd>
               </div>
+            </dl>
 
-              <div className="p-4 space-y-4 font-mono text-xs">
-                <table className="w-full border-collapse">
-                  <tbody>
-                    <tr className="border-b-2 border-base-content/10">
-                      <th className="py-2 pr-2 text-left font-bold uppercase text-base-content/60 w-2/5">
-                        CATEGORY:
-                      </th>
-                      <td className="py-2 text-left font-bold text-primary uppercase">
-                        {item.label}
-                      </td>
-                    </tr>
-                    <tr className="border-b-2 border-base-content/10">
-                      <th className="py-2 pr-2 text-left font-bold uppercase text-base-content/60">
-                        INTRODUCED:
-                      </th>
-                      <td className="py-2 text-left font-bold text-accent uppercase">
-                        VOLUME {item.introducedInVolume}
-                      </td>
-                    </tr>
-                    <tr>
-                      <th className="py-2 pr-2 text-left font-bold uppercase text-base-content/60">
-                        CLEARANCE:
-                      </th>
-                      <td className="py-2 text-left font-bold text-success uppercase">
-                        AUTHORIZED
-                      </td>
-                    </tr>
-                  </tbody>
-                </table>
-
-                {externalReferences.length > 0 && (
-                  <div className="pt-3 border-t-2 border-base-content/20 space-y-2">
-                    <div className="font-bold text-[10px] text-base-content/60 uppercase tracking-wider">
-                      EXTERNAL ARCHIVES:
-                    </div>
-                    <div className="grid gap-2">
-                      {externalReferences.map((reference) => (
-                        <a
-                          key={reference.href}
-                          href={reference.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn btn-xs rounded-none border-2 border-base-content font-mono font-bold uppercase tracking-wider bg-base-100 brutal-shadow-xs brutal-btn flex items-center justify-between"
-                        >
-                          <span>{reference.label}</span>
-                          <Icon path={ICON_PATHS.externalLink} className="h-3 w-3" />
-                        </a>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-            </div>
+            {externalReferences.length > 0 && (
+              <section>
+                <h2 className="font-bold mb-2">External references</h2>
+                <ul className="space-y-2">
+                  {externalReferences.map((reference) => (
+                    <li key={reference.href}>
+                      <a
+                        href={reference.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="link text-primary text-sm"
+                      >
+                        {reference.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
           </aside>
+
+          <article className="min-w-0">
+            <MarkdownRenderer
+              content={item.content}
+              references={references}
+              currentPath={currentPath}
+            />
+          </article>
         </div>
       </main>
     </div>

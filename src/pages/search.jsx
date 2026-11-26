@@ -35,57 +35,40 @@ export default function SearchPage() {
   return (
     <div className="min-h-screen">
       <main className="container mx-auto px-3 sm:px-6">
-        <section className="bg-base-200 border-2 border-base-content brutal-shadow p-6 sm:p-8 mb-8">
-          <div className="font-mono text-xs font-bold text-primary tracking-widest uppercase">
-            // ARCHIVE SEARCH ENGINE
-          </div>
-          <h1 className="text-3xl sm:text-4xl font-black uppercase font-mono tracking-tight mt-1">
-            Archive Search
-          </h1>
-          <p className="mt-2 text-xs sm:text-sm text-base-content/80 font-mono leading-relaxed">
-            {query
-              ? `Displaying records matching query "${query}" (Quarantine: Volume ${selectedVolume}).`
-              : "Enter a search term in the command bar to inspect the lore database."}
-          </p>
-        </section>
+        <h1 className="text-3xl sm:text-4xl font-black uppercase font-mono tracking-tight mb-4">
+          Search the Wiki
+        </h1>
 
         {!query ? (
-          <div className="bg-base-200 border-2 border-base-content brutal-shadow p-6 font-mono text-xs sm:text-sm">
-            <span className="text-primary font-bold">[?] PROMPT:</span> Enter a character name, pathway, deity, or artifact in the navigation search bar.
-          </div>
+          <p className="text-base-content/80">
+            Open search in the navigation bar to find characters, pathways, and other entries.
+          </p>
         ) : visibleItems.length === 0 ? (
-          <div className="bg-base-200 border-2 border-base-content brutal-shadow p-6 font-mono text-xs sm:text-sm">
-            <span className="text-warning font-bold">[!] NO RECORDS FOUND:</span> No declassified records match "{query}" within Volume {selectedVolume}.
-          </div>
+          <p className="text-base-content/80">
+            No entries match “{query}” at Volume {selectedVolume}.
+          </p>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-            {visibleItems.map((item) => (
-              <Link
-                key={item.href}
-                to={item.href}
-                className="bg-base-200 border-2 border-base-content brutal-shadow brutal-card p-5 flex flex-col justify-between gap-4 group"
-              >
-                <div>
-                  <div className="flex items-center justify-between gap-2 border-b border-base-content/10 pb-2 mb-3">
-                    <span className="inline-block bg-accent text-accent-content font-mono text-[10px] font-bold px-1.5 py-0.5 border border-black uppercase">
-                      {item.label}
-                    </span>
-                    <span className="font-mono text-[10px] font-bold text-base-content/60">
-                      VOL. {item.introducedInVolume}
-                    </span>
-                  </div>
-                  <h2 className="font-mono font-bold text-lg uppercase tracking-tight group-hover:text-primary transition-colors">
-                    {item.name}
-                  </h2>
-                </div>
-
-                <div className="pt-2 border-t border-base-content/10 flex items-center justify-between font-mono text-xs font-bold text-primary group-hover:text-accent transition-colors">
-                  <span>INSPECT RECORD</span>
-                  <span>→</span>
-                </div>
-              </Link>
-            ))}
-          </div>
+          <>
+            <p className="text-base-content/80 mb-4">Results for “{query}”</p>
+            {/* //used the same row layout as the category lists so results are easy to scan */}
+            <ul className="max-w-3xl divide-y divide-base-content/20 border-y border-base-content/20">
+              {visibleItems.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    to={item.href}
+                    className="block py-4 hover:bg-base-200 focus-visible:bg-base-200 group"
+                  >
+                    <h2 className="text-lg font-bold font-mono group-hover:text-primary group-focus-visible:text-primary">
+                      {item.name}
+                    </h2>
+                    <p className="mt-1 text-xs text-base-content/70">
+                      {item.label} introduced in Volume {item.introducedInVolume}
+                    </p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </>
         )}
       </main>
     </div>
